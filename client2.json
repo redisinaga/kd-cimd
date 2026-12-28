@@ -1,0 +1,15 @@
+{
+  "client_id": "https://cdn.jsdelivr.net/gh/redisinaga/kd-cimd@main/client2.json",
+  "client_name": "kd-cimd-probe",
+  "client_uri": "https://example.com",
+  "redirect_uris": [
+    "https://example.com/cb"
+  ],
+  "grant_types": [
+    "authorization_code"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none"
+}
